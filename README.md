@@ -9,7 +9,7 @@ This way you will not get any updates in the future.
 
 Run
 ```shell-script
-composer require --dev "rapidez/laravel-coding-standard"
+composer require --dev "rapidez/coding-standards"
 ```
 
 ### Editorconfig
@@ -17,7 +17,7 @@ composer require --dev "rapidez/laravel-coding-standard"
 The editorconfig is made so your editors are in sync with each other, to prevent different editor from constantly causing changes and conflicts with each other or other tools.
 
 ```shell-script
-\ln -sf vendor/rapidez/laravel-coding-standard/.editorconfig .editorconfig
+\ln -sf vendor/rapidez/coding-standards/.editorconfig .editorconfig
 ```
 
 ## PHPStan
@@ -28,10 +28,10 @@ First you should install [Larastan](https://github.com/larastan/larastan).
 composer require --dev "larastan/larastan"
 ```
 
-then copy the sample configuration file, this includes larastan with some basic setup from laravel-coding-standard, like the editor url button.
+then copy the sample configuration file, this includes larastan with some basic setup from coding-standards, like the editor url button.
 
 ```shell-script
-\cp vendor/rapidez/laravel-coding-standard/phpstan.sample.neon phpstan.neon
+\cp vendor/rapidez/coding-standards/phpstan.sample.neon phpstan.neon
 ```
 
 ### Optional - Copy workflow
@@ -40,7 +40,7 @@ Once you've installed PHPStan you could copy the analyse workflow to automatical
 
 ```shell-script
 \mkdir -p .github/workflows
-\cp vendor/rapidez/laravel-coding-standard/.github/sample-workflows/analyse.yml .github/workflows/analyse.yml
+\cp vendor/rapidez/coding-standards/.github/sample-workflows/analyse.yml .github/workflows/analyse.yml
 ```
 
 ## Rector
@@ -53,10 +53,10 @@ First you should install [rector-laravel](https://github.com/driftingly/rector-l
 composer require --dev "driftingly/rector-laravel"
 ```
 
-then copy the sample configuration file, this includes Rector with some basic setup from laravel-coding-standard.
+then copy the sample configuration file, this includes Rector with some basic setup from coding-standards.
 
 ```shell-script
-\cp vendor/rapidez/laravel-coding-standard/rector.sample.php rector.php
+\cp vendor/rapidez/coding-standards/rector.sample.php rector.php
 ```
 
 Rector is much more stable in it's changes than it ever was, rarely (if at all) making breaking changes.
@@ -73,7 +73,7 @@ yarn add --dev prettier prettier-plugin-tailwindcss @shufo/prettier-plugin-blade
 and add a .prettierrc
 
 ```shell-script
-\ln -sf vendor/rapidez/laravel-coding-standard/.prettierrc .prettierrc
+\ln -sf vendor/rapidez/coding-standards/.prettierrc .prettierrc
 ```
 
 ### Optional - Copy workflow
@@ -82,5 +82,5 @@ Once you've installed PHPStan you could copy the prettier workflow to automatica
 
 ```shell-script
 \mkdir -p .github/workflows
-\cp vendor/rapidez/laravel-coding-standard/.github/sample-workflows/prettier.yml .github/workflows/prettier.yml
+\cp vendor/rapidez/coding-standards/.github/sample-workflows/prettier.yml .github/workflows/prettier.yml
 ```

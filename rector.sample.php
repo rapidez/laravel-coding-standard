@@ -5,7 +5,7 @@ declare(strict_types=1);
 use Rector\Configuration\RectorConfigBuilder;
 
 /** @var RectorConfigBuilder $rectorConfig */
-$rectorConfig = require 'vendor/rapidez/laravel-coding-standard/rector.php';
+$rectorConfig = require 'vendor/rapidez/coding-standards/rector.php';
 
 $rectorConfig->withPaths([
     __DIR__ . '/app',

@@ -17,7 +17,7 @@ composer require --dev "rapidez/coding-standards"
 The editorconfig is made so your editors are in sync with each other, to prevent different editor from constantly causing changes and conflicts with each other or other tools.
 
 ```shell-script
-\ln -sf vendor/rapidez/coding-standards/.editorconfig .editorconfig
+ln -sf vendor/rapidez/coding-standards/.editorconfig .editorconfig
 ```
 
 ## PHPStan
@@ -31,7 +31,7 @@ composer require --dev "larastan/larastan"
 then copy the sample configuration file, this includes larastan with some basic setup from coding-standards, like the editor url button.
 
 ```shell-script
-\cp vendor/rapidez/coding-standards/phpstan.sample.neon phpstan.neon
+cp vendor/rapidez/coding-standards/phpstan.sample.neon phpstan.neon
 ```
 
 ### Optional - Copy workflow
@@ -39,8 +39,8 @@ then copy the sample configuration file, this includes larastan with some basic 
 Once you've installed PHPStan you could copy the analyse workflow to automatically run it for PRs
 
 ```shell-script
-\mkdir -p .github/workflows
-\cp vendor/rapidez/coding-standards/.github/sample-workflows/analyse.yml .github/workflows/analyse.yml
+mkdir -p .github/workflows
+curl --output .github/workflows/analyse.yml https://raw.githubusercontent.com/rapidez/workflows/refs/heads/master/.github/sample-workflows/analyse.yml
 ```
 
 ## Rector
@@ -56,7 +56,7 @@ composer require --dev "driftingly/rector-laravel"
 then copy the sample configuration file, this includes Rector with some basic setup from coding-standards.
 
 ```shell-script
-\cp vendor/rapidez/coding-standards/rector.sample.php rector.php
+cp vendor/rapidez/coding-standards/rector.sample.php rector.php
 ```
 
 Rector is much more stable in it's changes than it ever was, rarely (if at all) making breaking changes.
@@ -73,7 +73,7 @@ yarn add --dev prettier prettier-plugin-tailwindcss @shufo/prettier-plugin-blade
 and add a .prettierrc
 
 ```shell-script
-\ln -sf vendor/rapidez/coding-standards/.prettierrc .prettierrc
+ln -sf vendor/rapidez/coding-standards/.prettierrc .prettierrc
 ```
 
 ### Optional - Copy workflow
@@ -81,6 +81,6 @@ and add a .prettierrc
 Once you've installed PHPStan you could copy the prettier workflow to automatically run it for PRs
 
 ```shell-script
-\mkdir -p .github/workflows
-\cp vendor/rapidez/coding-standards/.github/sample-workflows/prettier.yml .github/workflows/prettier.yml
+mkdir -p .github/workflows
+curl --output .github/workflows/prettier.yml https://raw.githubusercontent.com/rapidez/workflows/refs/heads/master/.github/sample-workflows/prettier.yml
 ```

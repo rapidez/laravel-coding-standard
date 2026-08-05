@@ -6,6 +6,7 @@ use Rector\CodingStyle\Rector\Encapsed\EncapsedStringsToSprintfRector;
 use Rector\Config\RectorConfig;
 use Rector\DeadCode\Rector\MethodCall\RemoveNullArgOnNullDefaultParamRector;
 use Rector\Php74\Rector\Closure\ClosureToArrowFunctionRector;
+use Rector\Php81\Rector\Array_\ArrayToFirstClassCallableRector;
 use Rector\PostRector\Rector\NameImportingPostRector;
 use RectorLaravel\Rector\Class_\ModelCastsPropertyToCastsMethodRector;
 use RectorLaravel\Rector\MethodCall\RedirectRouteToToRouteHelperRector;
@@ -43,5 +44,8 @@ return RectorConfig::configure()
         RedirectRouteToToRouteHelperRector::class, // Skip turing redirect()->route(...) into `to_route`
         NameImportingPostRector::class => [ // Skip importing names in config files.
             'config'
-        ]
+        ],        
+        ArrayToFirstClassCallableRector::class => [ // Allow Array callable in config files since only they can be serialized.
+            'config',
+        ],
     ]);

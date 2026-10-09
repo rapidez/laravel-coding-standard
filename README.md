@@ -67,7 +67,7 @@ We still recommend running it manually instead of using workflows.
 To get prettier working in blade and frontend you will need to install prettier
 
 ```shell-script
-yarn add --dev prettier prettier-plugin-tailwindcss @shufo/prettier-plugin-blade
+pnpm add -D prettier prettier-plugin-tailwindcss @shufo/prettier-plugin-blade
 ```
 
 and add a .prettierrc
